@@ -20,7 +20,7 @@ The challenge is organized into progressively more demanding **rungs**.
 
 ### Rung 0 – Einstein-radius regression
 
-Rung 0 serves as an introduction to the challenge infrastructure and datasets. Participants train a regression model to infer the Einstein radius of simulated strong lenses.
+Rung 0 introduces the challenge infrastructure and datasets. Participants train a regression model to infer the Einstein radius of simulated strong lenses.
 
 The labeled dataset provides the quantities needed for training, while the unlabeled dataset withholds the Einstein radius and related parameters for evaluation.
 
